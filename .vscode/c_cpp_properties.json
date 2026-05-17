@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name":"MinGW",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/mahmo/OneDrive/Desktop/SFML-3.0.0/include",
+                "C:/msys64/ucrt64/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",  // Make sure this is the correct path to g++
+            "intelliSenseMode": "gcc-x64",  // Use GCC IntelliSense mode
+            "windowsSdkVersion": "10.0.20348.0",
+            "cStandard": "c17",
+            "cppStandard": "c++17"
+        }
+    ],
+    "version": 4
+}
